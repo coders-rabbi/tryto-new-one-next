@@ -1,0 +1,103 @@
+{
+    "shoes": [
+        {
+            "id": 1,
+            "name": "Air Runner Pro",
+            "brand": "Nike",
+            "price": 120,
+            "size": [
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "color": "Black",
+            "category": "Running",
+            "description": "Lightweight running shoes designed for speed, comfort, and long-distance performance.",
+            "inStock": true
+        },
+        {
+            "id": 2,
+            "name": "Ultra Boost X",
+            "brand": "Adidas",
+            "price": 140,
+            "size": [
+                6,
+                7,
+                8,
+                9
+            ],
+            "color": "White",
+            "category": "Sports",
+            "description": "High-performance sports shoes with responsive cushioning and breathable material.",
+            "inStock": true
+        },
+        {
+            "id": 3,
+            "name": "Classic Leather",
+            "brand": "Reebok",
+            "price": 95,
+            "size": [
+                8,
+                9,
+                10,
+                11,
+                12
+            ],
+            "color": "Brown",
+            "category": "Casual",
+            "description": "Timeless leather shoes offering durability, comfort, and everyday style.",
+            "inStock": false
+        },
+        {
+            "id": 4,
+            "name": "Street Style Max",
+            "brand": "Puma",
+            "price": 110,
+            "size": [
+                7,
+                8,
+                9,
+                10
+            ],
+            "color": "Red",
+            "category": "Sneakers",
+            "description": "Trendy sneakers built for urban fashion with a bold and modern design.",
+            "inStock": true
+        },
+        {
+            "id": 5,
+            "name": "Mountain Trekker",
+            "brand": "Woodland",
+            "price": 160,
+            "size": [
+                8,
+                9,
+                10,
+                11
+            ],
+            "color": "Olive",
+            "category": "Hiking",
+            "description": "Rugged hiking shoes designed for tough terrain, grip, and outdoor adventures.",
+            "inStock": true
+        },
+        {
+            "id": 6,
+            "name": "Urban Slip-On",
+            "brand": "Vans",
+            "price": 85,
+            "size": [
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "color": "Blue",
+            "category": "Casual",
+            "description": "Comfortable slip-on shoes perfect for daily wear with a relaxed street look.",
+            "inStock": false
+        }
+    ]
+}
